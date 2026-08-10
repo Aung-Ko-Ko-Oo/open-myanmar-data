@@ -74,17 +74,18 @@ from datasets import load_dataset
 dataset = load_dataset("Aung-Ko-Ko-Oo/open-myanmar-data")
 print(dataset['train'][0])
 
-
 import pandas as pd
 
 df = pd.read_csv("myanmar_kings_cleaned_dataset.csv")
 print(df.head())
-
 
 @misc{open_myanmar_data_2026,
   author = {Aung Ko Ko Oo},
   title = {Open Myanmar Data: Myanmar Kings & Historical Narrative Dataset},
   year = {2026},
   publisher = {GitHub / Hugging Face},
-  howpublished = {\url{[https://github.com/Aung-Ko-Ko-Oo/open-myanmar-data](https://github.com/Aung-Ko-Ko-Oo/open-myanmar-data)}}
+  howpublished = {\url{https://github.com/Aung-Ko-Ko-Oo/open-myanmar-data}}
 }
+
+
+

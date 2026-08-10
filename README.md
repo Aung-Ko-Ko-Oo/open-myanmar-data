@@ -1,5 +1,3 @@
-# open-myanmar-data
-Open-source Myanmar language datasets curated for NLP research, RAG applications, and AI benchmarks.
 ---
 language:
 - my
@@ -77,11 +75,12 @@ dataset = load_dataset("Aung-Ko-Ko-Oo/open-myanmar-data")
 print(dataset['train'][0])
 
 
-## Citation
+import pandas as pd
 
-If you use this dataset in your research or applications, please cite:
+df = pd.read_csv("myanmar_kings_cleaned_dataset.csv")
+print(df.head())
 
-```bibtex
+
 @misc{open_myanmar_data_2026,
   author = {Aung Ko Ko Oo},
   title = {Open Myanmar Data: Myanmar Kings & Historical Narrative Dataset},

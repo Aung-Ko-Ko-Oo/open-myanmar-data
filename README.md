@@ -76,7 +76,7 @@ print(dataset['train'][0])
 
 import pandas as pd
 
-df = pd.read_csv("myanmar_kings_cleaned_dataset.csv")
+df = pd.read_csv("myanmar_kings_dataset.csv")
 print(df.head())
 
 @misc{open_myanmar_data_2026,
